@@ -1,0 +1,29 @@
+:root {
+    /* Primary */
+    --primary: #183B2B;
+    --primary-light: #28563D;
+    --primary-dark: #10271D;
+
+    /* Secondary */
+    --secondary: #B85C32;
+    --secondary-light: #D17A4B;
+
+    /* Accent */
+    --accent: #C99A45;
+    --accent-light: #E1BD75;
+
+    /* Backgrounds */
+    --bg-main: #F5EBDD;
+    --bg-secondary: #E9DDCA;
+    --bg-dark: #24231F;
+
+    /* Text */
+    --text-primary: #292820;
+    --text-secondary: #777064;
+    --text-light: #F5EBDD;
+
+    /* Utilities */
+    --white: #FFFFFF;
+    --black: #000000;
+    --border: #D8CBB8;
+}
