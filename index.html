@@ -1,16 +1,176 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Funky ehh</title>
-    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="package/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar pre-scroll navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand"><i>Funky Ehh</i></a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse justify-content-center navbar-collapse">
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item"><a href="" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="" class="nav-link">Order Now</a></li>
+            <li class="nav-item"><a href="" class="nav-link">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero justify-content-center align-items-center d-flex">
+      <div class="hero-content container">
+        <h1 class="text-center">A Taste of Africa , Served with Passion</h1>
+        <p>
+          Discover the richness of African cuisine through authentic flavours,
+          carefully selected ingredients and meals prepared to bring people
+          together.
+        </p>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container mt-5 mb-5 py-3">
+        <h2 class="mb-5">Popular plates</h2>
+        <div class="row">
+          <div class="col-6 gy-2 col-lg-3">
+            <div class="card">
+              <div class="card-body">
+                <img src="./images/african-fried-rice.jpg" alt="" />
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <p>Fried rice with shrimp</p>
+                <p>$2</p>
+                <button class="btn">Order</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 gy-2 col-lg-3">
+            <div class="card">
+              <div class="card-body">
+                <img src="./images/jollof-rice-grilled-chicken.jpg" alt="" />
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <p>Jollof rice and grilled chicken</p>
+                <p>$3</p>
+                <button class="btn">Order</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 gy-2 col-lg-3">
+            <div class="card">
+              <div class="card-body">
+                <img src="./images/pounded-yam-vegetable-soup.jpg" alt="" />
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <p>Pounded yam and Egusi</p>
+                <p>$4</p>
+                <button class="btn">Order</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 gy-2 col-lg-3">
+            <div class="card">
+              <div class="card-body">
+                <img src="./images/zobo-drink.jpg" alt="" />
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <span class="bi bi-star-fill text-warning"></span>
+                <p>Chilled zobo</p>
+                <p>$1</p>
+                <button class="btn">Order</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="main-menu container mt-5 mb-3 py-3">
+      <h1 class="mb-5">Main Menu</h1>
+      <div class="row">
+        <div class="col-6 gy-2 col-md-3">
+          <div class="card">
+            <div class="card-body">
+              <img src="./images/11-grilled-fish.jpg" alt="" />
+              <p>Roasted fish</p>
+              <p>$10</p>
+              <button class="btn">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 gy-2 col-md-3">
+          <div class="card">
+            <div class="card-body">
+              <img src="./images/fried-plantain.jpg" alt="" />
+              <p>fried-plantain</p>
+              <p>$5</p>
+              <button class="btn">Order</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 gy-2 col-md-3">
+          <div class="card">
+            <div class="card-body">
+              <img src="./images/15-yam-porridge.jpg" alt="" />
+              <p>porrige</p>
+              <p>$12</p>
+              <button class="btn">Order</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="col-6 col-md-3 justify-content-center align-items-center d-flex"
+        >
+          <a href="collection.html" class="fs-3"
+            >View more <i class="bi bi-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container catering-container mt-5 mb-3 py-3">
+      <div class="row">
+        <div class="col-md-6">
+          <img src="./images/beef-suya.jpg" class="catering" alt="" />
+        </div>
+        <div class="col-md-6">
+          <h4 class="mb-3">Exceptional Catering for Every Occasion</h4>
+          <p>
+            Make every gathering memorable with delicious African cuisine,
+            freshly prepared and beatifully served.
+          </p>
+          <p>
+            From intimate family celebrations to weddings, corporate events and
+            special occasions, we bring authentic flavors and quality serice
+            straight to your table
+          </p>
+          <button class="btn">Book Now</button>
+        </div>
+      </div>
+    </section>
 
     <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+    <script src="jquery-4.1.0.js"></script>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
