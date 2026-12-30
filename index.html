@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Funky ehh</title>
-    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap.min.css" />
     <link rel="stylesheet" href="package/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -32,16 +32,13 @@
 
     <section class="hero justify-content-center align-items-center d-flex">
       <div class="hero-content container">
-        <h1 class="text-center">A Taste of Africa , Served with Passion</h1>
-        <p>
-          Discover the richness of African cuisine through authentic flavours,
-          carefully selected ingredients and meals prepared to bring people
-          together.
-        </p>
+        <h1 class="mb-3">Bringing fresh flavours straight to your table</h1>
+        <p>Enjoy delicious meals,freshly prepared to satisfy every craving.</p>
+        <button class="btn">Order now</button>
       </div>
     </section>
 
-    <section class="about">
+    <section class="about reveal">
       <div class="container mt-5 mb-5 py-3">
         <h2 class="mb-5">Popular plates</h2>
         <div class="row">
@@ -55,7 +52,15 @@
                 <span class="bi bi-star-fill text-warning"></span>
                 <p>Fried rice with shrimp</p>
                 <p>$2</p>
-                <button class="btn">Order</button>
+                <button
+                  class="btn cart"
+                  data-name="fried Rice"
+                  data-price="2"
+                  data-id="1"
+                  data-pic="./images/african-fried-rice.jpg"
+                >
+                  Order
+                </button>
               </div>
             </div>
           </div>
@@ -67,9 +72,17 @@
                 <span class="bi bi-star-fill text-warning"></span>
                 <span class="bi bi-star-fill text-warning"></span>
                 <span class="bi bi-star-fill text-warning"></span>
-                <p>Jollof rice and grilled chicken</p>
+                <p>Jollof rice and chicken</p>
                 <p>$3</p>
-                <button class="btn">Order</button>
+                <button
+                  class="btn cart"
+                  data-name="jollof rice"
+                  data-price="3"
+                  data-id="2"
+                  data-pic="./images/jollof-rice-grilled-chicken.jpg"
+                >
+                  Order
+                </button>
               </div>
             </div>
           </div>
@@ -82,9 +95,17 @@
                 <span class="bi bi-star-fill text-warning"></span>
                 <span class="bi bi-star-fill text-warning"></span>
                 <span class="bi bi-star-fill text-warning"></span>
-                <p>Pounded yam and Egusi</p>
+                <p>Pounded yam</p>
                 <p>$4</p>
-                <button class="btn">Order</button>
+                <button
+                  class="btn cart"
+                  data-name="pounded yam"
+                  data-id="3"
+                  data-price="4"
+                  data-pic="./images/pounded-yam-vegetable-soup.jpg"
+                >
+                  Order
+                </button>
               </div>
             </div>
           </div>
@@ -98,14 +119,22 @@
                 <span class="bi bi-star-fill text-warning"></span>
                 <p>Chilled zobo</p>
                 <p>$1</p>
-                <button class="btn">Order</button>
+                <button
+                  class="btn cart"
+                  data-name="Zobo"
+                  data-id="4"
+                  data-price="1"
+                  data-pic="./images/zobo-drink.jpg"
+                >
+                  Order
+                </button>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <section class="main-menu container mt-5 mb-3 py-3">
+    <section class="main-menu reveal container mt-5 mb-3 py-3">
       <h1 class="mb-5">Main Menu</h1>
       <div class="row">
         <div class="col-6 gy-2 col-md-3">
@@ -114,7 +143,15 @@
               <img src="./images/11-grilled-fish.jpg" alt="" />
               <p>Roasted fish</p>
               <p>$10</p>
-              <button class="btn">Order</button>
+              <button
+                class="btn cart"
+                data-name="Roasted fish"
+                data-id="5"
+                data-price="10"
+                data-pic="./images/11-grilled-fish.jpg"
+              >
+                Order
+              </button>
             </div>
           </div>
         </div>
@@ -124,7 +161,15 @@
               <img src="./images/fried-plantain.jpg" alt="" />
               <p>fried-plantain</p>
               <p>$5</p>
-              <button class="btn">Order</button>
+              <button
+                class="btn cart"
+                data-name="fried-plantain"
+                data-id="6"
+                data-price="5"
+                data-pic="./images/fried-plantain.jpg"
+              >
+                Order
+              </button>
             </div>
           </div>
         </div>
@@ -134,27 +179,35 @@
               <img src="./images/15-yam-porridge.jpg" alt="" />
               <p>porrige</p>
               <p>$12</p>
-              <button class="btn">Order</button>
+              <button
+                class="btn cart"
+                data-name="porrige"
+                data-id="7"
+                data-price="12"
+                data-pic="./images/15-yam-porridge.jpg"
+              >
+                Order
+              </button>
             </div>
           </div>
         </div>
         <div
           class="col-6 col-md-3 justify-content-center align-items-center d-flex"
         >
-          <a href="collection.html" class="fs-3"
-            >View more <i class="bi bi-arrow-right"></i
+          <a href="cart.html" class="fs-3"
+            >View Cart <i class="bi bi-arrow-right"></i
           ></a>
         </div>
       </div>
     </section>
 
-    <section class="container catering-container mt-5 mb-3 py-3">
+    <section class="container-fluid reveal catering-container mt-5 py-3">
       <div class="row">
         <div class="col-md-6">
           <img src="./images/beef-suya.jpg" class="catering" alt="" />
         </div>
         <div class="col-md-6">
-          <h4 class="mb-3">Exceptional Catering for Every Occasion</h4>
+          <h3 class="mb-3">Exceptional Catering for Every Occasion</h3>
           <p>
             Make every gathering memorable with delicious African cuisine,
             freshly prepared and beatifully served.
@@ -169,8 +222,9 @@
       </div>
     </section>
 
-    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
-    <script src="jquery-4.1.0.js"></script>
+
+    <script src="bootstrap.bundle.js"></script>
+      <script src="jquery-4.1.0.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

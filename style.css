@@ -27,12 +27,46 @@
     --black: #000000;
     --border: #D8CBB8;
 }
+@font-face {
+    font-family: 'playfair';
+    src: url(./fonts/PlayfairDisplay-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(./fonts/CormorantGaramond-SemiBold.ttf);
+}
+
+h1 {
+    font-family: playfair;
+}
+h2 {
+    font-family: playfair;
+}
+h3 {
+    font-family: playfair;
+    font-size: 30px;
+}
+
+p{
+    font-family: poppins;
+    font-size: 25px;
+}
+a{
+    font-family: poppins;
+    font-size: 20px !important;
+}
+.btn{
+    font-family: poppins;
+    font-size: 17px;
+    font-weight: 900 !important;
+}
 body {
     background-color: var(--bg-secondary);
 }
 .navbar{
     position: sticky;
     top: 0;
+    font-family: poppins;
     background: transparent;
     margin-bottom: -85px;
     z-index: 1000;
@@ -61,6 +95,15 @@ body {
         background: var(--bg-main);
     }
 }
+.reveal{
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 1s ease;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
 .hero {
     background: linear-gradient(90deg,rgba(18, 36, 18, 0.5) ), url(./images/funkyhero.png);
     width: 100%;
@@ -68,6 +111,10 @@ body {
     background-position:top;
     background-size: cover;
     background-repeat: no-repeat;
+}
+.hero-content .btn{
+    color: var(--white);
+    background: var(--secondary);
 }
 .hero h1 {
     color: var(--text-light);
@@ -86,6 +133,7 @@ body {
     border: 1px solid var(--border);
     background: var(--bg-main);
     transition: .4s ease;
+    font-family: poppins;
 }
 .row .card img{
     width: 100%;
@@ -98,14 +146,15 @@ body {
 }
 .catering-container{
     background: var(--secondary);
-    border-radius: 12px;
     height: auto;
 }
 .catering-container img{
     width: 100%;
     height: 350px;
+    border-radius: 12px;
 }
-.col-md-6 h4{
+
+.col-md-6 h3{
     color: var(--white);
 }
 .col-md-6 p{
@@ -116,14 +165,27 @@ body {
     border: 1px solid;
     color: var(--secondary);
 }
+footer{
+    background: #173D3A;
+    color: var(--white);
+}
 @media (max-width:576px) {
+    p{
+        font-size: 19px;
+    }
+    a{
+        font-size:15px !important;
+    }
+    h3{
+       font-size: 25px;
+    }
     .navbar {
         background: rgba(0,0,0,0.9);
         margin-bottom: 0;
     }
     .hero{
         width: 100%;
-        min-height: 450px;
+        min-height: 350px;
         background-position: center;
         height: auto;
     }
