@@ -40,27 +40,33 @@
 
 h1 {
     font-family: playfair;
+    font-display: swap !important;
 }
 h2 {
     font-family: playfair;
+    font-display: swap !important;
 }
 h3 {
     font-family: playfair;
     font-size: 30px;
+    font-display: swap !important;
 }
 
 p{
     font-family: poppins;
     font-size: 25px;
+    font-display: swap !important;
 }
 a{
     font-family: poppins;
     font-size: 20px !important;
+    font-display: swap !important;
 }
 .btn{
     font-family: poppins;
     font-size: 17px;
     font-weight: 900 !important;
+    font-display: swap !important;
 }
 body {
     background-color: var(--bg-secondary);
@@ -100,7 +106,7 @@ body {
 .reveal{
     opacity: 0;
     transform: translateY(50px);
-    transition: 1.5sg ease;
+    transition: 1.5s ease;
 }
 .reveal.active {
     opacity: 1;
