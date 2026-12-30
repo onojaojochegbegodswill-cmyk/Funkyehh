@@ -106,7 +106,7 @@ body {
 .reveal{
     opacity: 0;
     transform: translateY(50px);
-    transition: 1.5s ease;
+    transition: 1s ease;
 }
 .reveal.active {
     opacity: 1;
