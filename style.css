@@ -100,7 +100,7 @@ body {
 .reveal{
     opacity: 0;
     transform: translateY(50px);
-    transition: 1.5ss ease;
+    transition: 1.5sg ease;
 }
 .reveal.active {
     opacity: 1;
@@ -171,6 +171,12 @@ footer{
     background: #173D3A;
     color: var(--white);
 }
+@media (max-width:770) {
+    .navbar {
+        background: var(--primary-light);
+        margin-bottom: 0;
+    }
+}
 @media (max-width:576px) {
     p{
         font-size: 19px;
@@ -182,7 +188,7 @@ footer{
        font-size: 25px;
     }
     .navbar {
-        background: rgba(0,0,0,0.9);
+        background: var(--primary-light);
         margin-bottom: 0;
     }
     .hero{
