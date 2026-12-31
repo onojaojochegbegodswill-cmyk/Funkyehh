@@ -47,7 +47,8 @@ $(".cart").click(function () {
     }
     localStorage.setItem("userCart", JSON.stringify(userCart));
     console.log(JSON.parse(localStorage.getItem("userCart")));
-    
-    alert("saved")
+    $(this).next(".text-success").show(500, function () { 
+      $(".text-success").fadeOut(1500)
+     })
   });
  

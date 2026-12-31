@@ -168,6 +168,9 @@ body {
     z-index: 1000;
     animation: float 1.5s ease-in-out infinite;
 }
+.text-success{
+    display: none;
+}
 @keyframes float {
     0%{
         transform: translateY(0)
