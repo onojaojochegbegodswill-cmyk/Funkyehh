@@ -4,8 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Funky ehh</title>
-    <link rel="preload" href="fonts/PlayfairDisplay-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
-    <link rel="preload" href="fonts/CormorantGaramond-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+    <link
+      rel="preload"
+      href="fonts/PlayfairDisplay-VariableFont_wght.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/CormorantGaramond-SemiBold.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
     <link rel="stylesheet" href="bootstrap.min.css" />
     <link rel="stylesheet" href="package/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="style.css" />
@@ -24,7 +36,7 @@
         <div id="nav" class="collapse justify-content-center navbar-collapse">
           <ul class="navbar-nav gap-3">
             <li class="nav-item"><a href="" class="nav-link">Home</a></li>
-            <li class="nav-item"><a href="" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
             <li class="nav-item"><a href="" class="nav-link">Order Now</a></li>
             <li class="nav-item"><a href="" class="nav-link">Contact Us</a></li>
           </ul>
@@ -40,9 +52,9 @@
       </div>
     </section>
 
-    <section class="about reveal">
+    <section id="about"  class="about reveal">
       <div class="container mt-5 mb-5 py-3">
-        <h2 class="mb-5">Popular plates</h2>
+        <h2 class="mb-5">Main Menu</h2>
         <div class="row">
           <div class="col-6 gy-2 col-lg-3">
             <div class="card">
@@ -136,10 +148,9 @@
         </div>
       </div>
     </section>
-    <section class="main-menu reveal container mt-5 mb-3 py-3">
-      <h1 class="mb-5">Main Menu</h1>
+    <section  class="main-menu reveal container mt-3 mb-3 py-3">
       <div class="row">
-        <div class="col-6 gy-2 col-md-3">
+        <div class="col-6 gy-2 col-lg-3">
           <div class="card">
             <div class="card-body">
               <img src="./images/11-grilled-fish.jpg" alt="" />
@@ -157,7 +168,7 @@
             </div>
           </div>
         </div>
-        <div class="col-6 gy-2 col-md-3">
+        <div class="col-6 gy-2 col-lg-3">
           <div class="card">
             <div class="card-body">
               <img src="./images/fried-plantain.jpg" alt="" />
@@ -175,7 +186,7 @@
             </div>
           </div>
         </div>
-        <div class="col-6 gy-2 col-md-3">
+        <div class="col-6 gy-2 col-lg-3">
           <div class="card">
             <div class="card-body">
               <img src="./images/15-yam-porridge.jpg" alt="" />
@@ -193,12 +204,23 @@
             </div>
           </div>
         </div>
-        <div
-          class="col-6 col-md-3 justify-content-center align-items-center d-flex"
-        >
-          <a href="cart.html" class="fs-3"
-            >View Cart <i class="bi bi-arrow-right"></i
-          ></a>
+        <div class="col-6 gy-2 col-lg-3">
+          <div class="card">
+            <div class="card-body">
+              <img src="./images/07-moi-moi.jpg" alt="" />
+              <p>MOI MOI</p>
+              <p>$14</p>
+              <button
+                class="btn cart"
+                data-name="porrige"
+                data-id="8"
+                data-price="14"
+                data-pic="./images/07-moi-moi.jpg"
+              >
+                Order
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -224,9 +246,14 @@
       </div>
     </section>
 
+    <nav class="bottom-nav">
+      <a href="cart.html" class="nav-item nav-item2">
+        <i class="bi bi-cart3"></i>
+      </a>
+    </nav>
 
     <script src="bootstrap.bundle.js"></script>
-      <script src="jquery-4.1.0.js"></script>
+    <script src="jquery-4.1.0.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

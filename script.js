@@ -18,4 +18,36 @@ $(document).ready(function () {
       }
     });
   }, 200);
+
+  
 });
+$(".cart").click(function () { 
+    let id =$(this).data("id");
+    let name =$(this).data("name");
+    let pic =$(this).data("pic");
+    let price =$(this).data("price");
+
+    let userCart = JSON.parse(localStorage.getItem("userCart")) || [];
+    let produc = userCart.find((item)=> item.id == id)
+
+    
+    
+    if (produc) {
+      produc.quantity++;
+      console.log("NEW QUANTITY:", produc.quantity);
+      
+    }else{
+      userCart.push({
+        id:id,
+        name:name,
+        pic:pic,
+        price:price,
+        quantity:1
+      })
+    }
+    localStorage.setItem("userCart", JSON.stringify(userCart));
+    console.log(JSON.parse(localStorage.getItem("userCart")));
+    
+    alert("saved")
+  });
+ 
